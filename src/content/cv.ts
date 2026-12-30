@@ -37,10 +37,10 @@ export const cv = {
 			],
 		},
 		{
-			title: "Outreach and campaign planning",
+			title: "AI for business",
 			organisation: "Agentic Fluxus",
 			points: [
-				"Drafted a cold email campaign and explored potential partnerships with YouTube creators.",
+				"Worked with the team at Amsterdam’s A’DAM Tower to explore how companies can automate routine tasks with AI.",
 			],
 		},
 		{

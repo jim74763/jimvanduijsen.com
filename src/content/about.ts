@@ -27,8 +27,8 @@ export const experience: AboutItem[] = [
 	},
 	{
 		title: "Agentic Fluxus",
-		subtitle: "Outreach and campaign planning",
-		body: "I help plan how Agentic Fluxus reaches potential customers. I drafted a cold email campaign and explored ways to work with YouTube creators.",
+		subtitle: "AI for business",
+		body: "I work with the Agentic Fluxus team based in Amsterdam’s A’DAM Tower. We explore how companies can use AI to automate routine tasks.",
 	},
 	{
 		title: "DC Lab website, THUAS",
