@@ -37,6 +37,13 @@ export const cv = {
 			],
 		},
 		{
+			title: "Outreach and campaign planning",
+			organisation: "Agentic Fluxus",
+			points: [
+				"Drafted a cold email campaign and explored potential partnerships with YouTube creators.",
+			],
+		},
+		{
 			title: "Frontend developer",
 			organisation: "DC Lab website, THUAS",
 			points: [

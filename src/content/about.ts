@@ -26,6 +26,11 @@ export const experience: AboutItem[] = [
 		body: "The largest crypto and blockchain news outlet in the Benelux. I worked on the migration from WordPress to Next.js, migrating 50+ pages and rebuilding many of the original pages pixel-perfect in React, TypeScript and Tailwind. I also implemented Google Publisher Tag to serve ads.",
 	},
 	{
+		title: "Agentic Fluxus",
+		subtitle: "Outreach and campaign planning",
+		body: "I help plan how Agentic Fluxus reaches potential customers. I drafted a cold email campaign and explored ways to work with YouTube creators.",
+	},
+	{
 		title: "DC Lab website, THUAS",
 		link: "https://dc-lab.org",
 		linkLabel: "Visit DC Lab",
