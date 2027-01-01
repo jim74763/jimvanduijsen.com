@@ -19,19 +19,21 @@ export const story = {
 export const experience: AboutItem[] = [
 	{
 		title: "Agentic Fluxus",
+		period: "2026 to present",
 		subtitle: "AI for business",
 		body: "I work with the Agentic Fluxus team based in Amsterdam’s A’DAM Tower. We create custom AI solutions for businesses and enterprises.",
 	},
 	{
 		title: "Crypto Insiders",
 		subtitle: "Frontend developer",
-		period: "2025 to present",
+		period: "2025–2026",
 		link: "https://crypto-insiders.nl",
 		linkLabel: "Visit Crypto Insiders",
 		body: "The largest crypto and blockchain news outlet in the Benelux. I worked on the migration from WordPress to Next.js, migrating 50+ pages and rebuilding many of the original pages pixel-perfect in React, TypeScript and Tailwind. I also implemented Google Publisher Tag to serve ads.",
 	},
 	{
 		title: "Web agency (jimvd.xyz)",
+		period: "2025",
 		link: "https://jimvd.xyz",
 		linkLabel: "Visit Jimvd.xyz",
 		extraLink: {

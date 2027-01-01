@@ -29,6 +29,7 @@ export const cv = {
 		{
 			title: "AI for business",
 			organisation: "Agentic Fluxus",
+			period: "2026 to present",
 			points: [
 				"Work with the team at Amsterdam’s A’DAM Tower to create custom AI solutions for businesses and enterprises.",
 			],
@@ -36,7 +37,7 @@ export const cv = {
 		{
 			title: "Frontend developer",
 			organisation: "Crypto Insiders",
-			period: "2025 to present",
+			period: "2025–2026",
 			points: [
 				"Largest crypto and blockchain news outlet in the Benelux.",
 				"Migrated 50+ pages from WordPress to Next.js, rebuilding many of them pixel-perfect in React, TypeScript and Tailwind.",
@@ -46,6 +47,7 @@ export const cv = {
 		{
 			title: "Founder",
 			organisation: "Web agency (jimvd.xyz)",
+			period: "2025",
 			points: [
 				"Built Next.js and React sites for clients. Portfolio and testimonials are online at jimvd.xyz.",
 			],
