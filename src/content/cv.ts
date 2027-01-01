@@ -44,14 +44,6 @@ export const cv = {
 			],
 		},
 		{
-			title: "Frontend developer",
-			organisation: "DC Lab website, THUAS",
-			points: [
-				"Built the site for the DC Lab research group, where they publish events and papers.",
-				"Next.js, React, Tailwind and Payload CMS, so the team can update content without a developer.",
-			],
-		},
-		{
 			title: "Founder",
 			organisation: "Web agency (jimvd.xyz)",
 			points: [
@@ -90,6 +82,11 @@ export const cv = {
 		},
 	],
 	projects: [
+		{
+			title: "DC Lab website, THUAS",
+			text: "Built a site with Next.js, React, Tailwind and Payload CMS so the DC Lab research team can publish events and papers without a developer.",
+			href: "https://dc-lab.org",
+		},
 		{
 			title: "Instantly add-on",
 			text: "Self-hosted companion to Instantly.ai for handling cold-email replies, managing leads and testing delivery.",

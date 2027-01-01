@@ -31,12 +31,6 @@ export const experience: AboutItem[] = [
 		body: "I work with the Agentic Fluxus team based in Amsterdam’s A’DAM Tower. We explore how companies can use AI to automate routine tasks.",
 	},
 	{
-		title: "DC Lab website, THUAS",
-		link: "https://dc-lab.org",
-		linkLabel: "Visit DC Lab",
-		body: "A site for the DC Lab research group where they publish events and papers. Built with Next.js, React, Tailwind and Payload CMS, so the team can update content without a developer.",
-	},
-	{
 		title: "Web agency (jimvd.xyz)",
 		link: "https://jimvd.xyz",
 		linkLabel: "Visit Jimvd.xyz",
@@ -62,6 +56,12 @@ export const education: AboutItem[] = [
 ];
 
 export const projects: AboutItem[] = [
+	{
+		title: "DC Lab website, THUAS",
+		link: "https://dc-lab.org",
+		linkLabel: "Visit DC Lab",
+		body: "A site for the DC Lab research group where they publish events and papers. Built with Next.js, React, Tailwind and Payload CMS, so the team can update content without a developer.",
+	},
 	{
 		title: "Instantly add-on",
 		link: "https://github.com/jim74763/instantly-addon",
