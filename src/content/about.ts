@@ -20,7 +20,7 @@ export const experience: AboutItem[] = [
 	{
 		title: "Agentic Fluxus",
 		subtitle: "AI for business",
-		body: "I work with the Agentic Fluxus team based in Amsterdam’s A’DAM Tower. We create custom AI solutions for businesses.",
+		body: "I work with the Agentic Fluxus team based in Amsterdam’s A’DAM Tower. We create custom AI solutions for businesses and enterprises.",
 	},
 	{
 		title: "Crypto Insiders",

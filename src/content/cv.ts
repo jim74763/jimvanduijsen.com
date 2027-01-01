@@ -30,7 +30,7 @@ export const cv = {
 			title: "AI for business",
 			organisation: "Agentic Fluxus",
 			points: [
-				"Work with the team at Amsterdam’s A’DAM Tower to create custom AI solutions for businesses.",
+				"Work with the team at Amsterdam’s A’DAM Tower to create custom AI solutions for businesses and enterprises.",
 			],
 		},
 		{
