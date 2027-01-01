@@ -57,6 +57,9 @@ export const education: AboutItem[] = [
 	},
 ];
 
+export const projectsNote =
+	"I’ve built a lot more cool projects that I haven’t published yet.";
+
 export const projects: AboutItem[] = [
 	{
 		title: "DC Lab website, THUAS",

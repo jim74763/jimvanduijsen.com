@@ -1,3 +1,4 @@
+import { projectsNote } from "../../content/about.js";
 import { cv } from "../../content/cv.js";
 
 const SectionTitle = ({ children }: { children: string }) => (
@@ -112,6 +113,9 @@ export const CvView = () => (
 						</li>
 					))}
 				</ul>
+				<p className="mt-3 text-sm font-medium leading-relaxed text-muted-foreground">
+					{projectsNote}
+				</p>
 			</section>
 
 			<section>
