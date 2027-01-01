@@ -27,6 +27,13 @@ export const cv = {
 	],
 	experience: [
 		{
+			title: "AI for business",
+			organisation: "Agentic Fluxus",
+			points: [
+				"Work with the team at Amsterdam’s A’DAM Tower to create custom AI solutions for businesses.",
+			],
+		},
+		{
 			title: "Frontend developer",
 			organisation: "Crypto Insiders",
 			period: "2025 to present",
@@ -34,13 +41,6 @@ export const cv = {
 				"Largest crypto and blockchain news outlet in the Benelux.",
 				"Migrated 50+ pages from WordPress to Next.js, rebuilding many of them pixel-perfect in React, TypeScript and Tailwind.",
 				"Implemented Google Publisher Tag to serve ads.",
-			],
-		},
-		{
-			title: "AI for business",
-			organisation: "Agentic Fluxus",
-			points: [
-				"Worked with the team at Amsterdam’s A’DAM Tower to explore how companies can automate routine tasks with AI.",
 			],
 		},
 		{

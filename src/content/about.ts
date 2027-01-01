@@ -18,17 +18,17 @@ export const story = {
 
 export const experience: AboutItem[] = [
 	{
+		title: "Agentic Fluxus",
+		subtitle: "AI for business",
+		body: "I work with the Agentic Fluxus team based in Amsterdam’s A’DAM Tower. We create custom AI solutions for businesses.",
+	},
+	{
 		title: "Crypto Insiders",
 		subtitle: "Frontend developer",
 		period: "2025 to present",
 		link: "https://crypto-insiders.nl",
 		linkLabel: "Visit Crypto Insiders",
 		body: "The largest crypto and blockchain news outlet in the Benelux. I worked on the migration from WordPress to Next.js, migrating 50+ pages and rebuilding many of the original pages pixel-perfect in React, TypeScript and Tailwind. I also implemented Google Publisher Tag to serve ads.",
-	},
-	{
-		title: "Agentic Fluxus",
-		subtitle: "AI for business",
-		body: "I work with the Agentic Fluxus team based in Amsterdam’s A’DAM Tower. We explore how companies can use AI to automate routine tasks.",
 	},
 	{
 		title: "Web agency (jimvd.xyz)",
