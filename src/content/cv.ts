@@ -7,11 +7,11 @@ export type CvRole = {
 
 export const cv = {
 	name: "Jim van Duijsen",
-	headline: "Frontend developer",
+	headline: "Frontend developer | AI & automation",
 	location: "The Netherlands",
 	availability: "Available for part-time work",
 	summary:
-		"Frontend developer working in Next.js, React and TypeScript, growing into full stack. I started building websites in high school, taught myself TypeScript and React, and turned that into client work, then a job. Currently working at Crypto Insiders and studying International Business at THUAS.",
+		"I'm a frontend developer and International Business student at THUAS looking for part-time AI operator work. I build websites with Next.js, React and TypeScript and automate workflows with n8n. At Crypto Insiders, I migrated 50+ pages from WordPress to Next.js.",
 	links: [
 		{ label: "jimvanduijsen.com", href: "https://www.jimvanduijsen.com" },
 		{
@@ -31,7 +31,7 @@ export const cv = {
 			organisation: "Agentic Fluxus",
 			period: "2026 to present",
 			points: [
-				"Work with the team at Amsterdam’s A’DAM Tower to create custom AI solutions for businesses and enterprises.",
+				"I work with the Agentic Fluxus team at A’DAM Tower in Amsterdam. The team creates custom AI solutions for businesses and enterprises.",
 			],
 		},
 		{
@@ -71,12 +71,12 @@ export const cv = {
 			value: "Next.js, React, TypeScript, Tailwind, Payload CMS",
 		},
 		{
-			label: "AI coding agents",
-			value: "Claude Code, Codex, Pi",
+			label: "AI & automation",
+			value: "Claude Code, Codex, Pi, n8n",
 		},
 		{
 			label: "Infrastructure",
-			value: "Docker, Caddy, Coolify, Hetzner VPS, Grafana, n8n",
+			value: "Docker, Caddy, Coolify, Hetzner VPS, Grafana",
 		},
 		{
 			label: "IoT and embedded",
@@ -96,7 +96,7 @@ export const cv = {
 		},
 		{
 			title: "Template site",
-			text: "AI-generated website demos built from prebuilt templates, used for email marketing.",
+			text: "Built a tool that combines AI and reusable templates to generate website demos for outreach.",
 			href: "https://github.com/jim74763/template-site",
 		},
 		{

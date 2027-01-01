@@ -63,7 +63,7 @@ export const CvView = () => (
 			<section>
 				<SectionTitle>Profile</SectionTitle>
 				<p className="text-sm font-medium leading-relaxed text-muted-foreground">
-					{cv.summary} {cv.availability}.
+					{cv.summary}
 				</p>
 			</section>
 

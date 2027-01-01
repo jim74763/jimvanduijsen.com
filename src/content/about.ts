@@ -11,7 +11,7 @@ export type AboutItem = {
 
 export const story = {
 	paragraphs: [
-		"I'm a frontend developer working in Next.js, React and TypeScript, growing into full stack. I started building websites while still in high school, taught myself TypeScript and React, and turned that into client work, then a job. Today I work at Crypto Insiders and study International Business at THUAS. I'm available for part-time work.",
+		"I'm a frontend developer working with Next.js, React and TypeScript, growing into full stack and AI automation. I started building websites while still in high school, taught myself TypeScript and React, and turned that into client work, then a job. Today I work with Agentic Fluxus, where we create custom AI solutions for businesses and enterprises, and study International Business at THUAS. I'm available for part-time work.",
 	],
 	languages: "Dutch (native), English (fluent)",
 };
