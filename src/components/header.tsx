@@ -5,11 +5,11 @@ export const Header = () => {
 		<header className="absolute inset-x-0 top-0 z-10 border-b border-border bg-background">
 			<input type="checkbox" id="menu-toggle" className="sr-only peer/menu" />
 
-			<div className="flex h-[60px] items-center justify-between px-4 sm:px-16">
+			<div className="flex h-[60px] items-center justify-between px-4 lg:px-16">
 				<div className="flex items-center gap-3">
 					<label
 						htmlFor="menu-toggle"
-						className="flex cursor-pointer items-center p-1 sm:hidden"
+						className="flex cursor-pointer items-center p-1 lg:hidden"
 						aria-label="Toggle navigation menu"
 					>
 						<img
@@ -30,7 +30,7 @@ export const Header = () => {
 					</a>
 				</div>
 
-				<nav className="hidden items-center gap-8 sm:flex">
+				<nav className="hidden items-center gap-8 lg:flex">
 					{navLinks.map((link) => (
 						<a
 							key={link.label}
@@ -43,7 +43,7 @@ export const Header = () => {
 				</nav>
 			</div>
 
-			<nav className="hidden flex-col sm:hidden peer-checked/menu:flex">
+			<nav className="hidden flex-col lg:hidden peer-checked/menu:flex">
 				<a
 					href="/"
 					className="border-t border-border px-6 py-4 text-base font-medium leading-[1.45] tracking-[-0.08px] transition hover:opacity-60"

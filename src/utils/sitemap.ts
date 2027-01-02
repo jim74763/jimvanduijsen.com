@@ -2,11 +2,11 @@ const BASE_URL = "https://www.jimvanduijsen.com";
 
 // Bump a page's lastmod when its content actually changes.
 const pages = [
-	{ path: "/", lastmod: "2026-09-03" },
+	{ path: "/", lastmod: "2027-01-02" },
 	{ path: "/about", lastmod: "2026-10-20" },
 	{ path: "/contact", lastmod: "2027-01-02" },
 	{ path: "/call", lastmod: "2027-01-02" },
-	{ path: "/software", lastmod: "2026-09-03" },
+	{ path: "/software", lastmod: "2027-01-02" },
 ];
 
 export const sitemap = () => `<?xml version="1.0" encoding="UTF-8"?>

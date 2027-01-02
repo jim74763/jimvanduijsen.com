@@ -22,7 +22,7 @@ const Contact = () => {
 						href="/call"
 						className="mt-5 inline-flex rounded-full border border-border px-5 py-2 text-sm font-semibold tracking-tight transition hover:bg-foreground hover:text-background"
 					>
-						Book a 30-minute call
+						Book a call
 					</a>
 				</header>
 				<div className="h-[650px] w-full overflow-hidden lg:flex-1">

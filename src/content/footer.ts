@@ -20,6 +20,7 @@ export const footerLinks: FooterLink[] = [
 		label: "hello@jimvanduijsen.nl",
 		href: "mailto:hello@jimvanduijsen.nl",
 	},
+	{ label: "Book a call", href: "/call" },
 ];
 
 export const footerMetaItems: FooterMetaItem[] = [

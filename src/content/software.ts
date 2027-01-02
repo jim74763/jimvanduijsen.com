@@ -66,6 +66,13 @@ export const softwareCategories: SoftwareCategory[] = [
 		name: "AI tools",
 		items: [
 			{
+				name: "Rakazo",
+				href: "https://rakazo.com/",
+				icon: `${ICON_BASE}/rakazo.png`,
+				description:
+					"I use Rakazo to give research, coding and recurring tasks their own AI assistants, each with its own memory and tools.",
+			},
+			{
 				name: "Herdr",
 				href: "https://herdr.dev",
 				icon: `${ICON_BASE}/herdr.svg`,
