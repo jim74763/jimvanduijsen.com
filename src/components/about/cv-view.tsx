@@ -68,6 +68,27 @@ export const CvView = () => (
 			</section>
 
 			<section>
+				<SectionTitle>Projects</SectionTitle>
+				<ul className="space-y-2 text-sm font-medium leading-relaxed">
+					{cv.projects.map((project) => (
+						<li key={project.title} className="break-inside-avoid">
+							{project.href ? (
+								<a href={project.href} className="font-semibold underline">
+									{project.title}
+								</a>
+							) : (
+								<span className="font-semibold">{project.title}</span>
+							)}
+							<span className="text-muted-foreground">: {project.text}</span>
+						</li>
+					))}
+				</ul>
+				<p className="mt-3 text-sm font-medium leading-relaxed text-muted-foreground">
+					{projectsNote}
+				</p>
+			</section>
+
+			<section>
 				<SectionTitle>Experience</SectionTitle>
 				<div className="space-y-4 print:space-y-3">
 					{cv.experience.map((role) => (
@@ -95,27 +116,6 @@ export const CvView = () => (
 						</div>
 					))}
 				</dl>
-			</section>
-
-			<section>
-				<SectionTitle>Projects</SectionTitle>
-				<ul className="space-y-2 text-sm font-medium leading-relaxed">
-					{cv.projects.map((project) => (
-						<li key={project.title} className="break-inside-avoid">
-							{project.href ? (
-								<a href={project.href} className="font-semibold underline">
-									{project.title}
-								</a>
-							) : (
-								<span className="font-semibold">{project.title}</span>
-							)}
-							<span className="text-muted-foreground">: {project.text}</span>
-						</li>
-					))}
-				</ul>
-				<p className="mt-3 text-sm font-medium leading-relaxed text-muted-foreground">
-					{projectsNote}
-				</p>
 			</section>
 
 			<section>

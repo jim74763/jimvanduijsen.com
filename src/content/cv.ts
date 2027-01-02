@@ -7,7 +7,7 @@ export type CvRole = {
 
 export const cv = {
 	name: "Jim van Duijsen",
-	headline: "Frontend developer | AI & automation",
+	headline: "AI Operator | Automation & Web Development",
 	location: "The Netherlands",
 	availability: "Available for part-time work",
 	summary:
@@ -86,17 +86,17 @@ export const cv = {
 	projects: [
 		{
 			title: "DC Lab website, THUAS",
-			text: "Built a site with Next.js, React, Tailwind and Payload CMS so the DC Lab research team can publish events and papers without a developer.",
+			text: "Built a Next.js site with Payload CMS so DC Lab researchers can publish events and papers without a developer.",
 			href: "https://dc-lab.org",
 		},
 		{
 			title: "Instantly add-on",
-			text: "Self-hosted companion to Instantly.ai for handling cold-email replies, managing leads and testing delivery.",
+			text: "Built a self-hosted Instantly add-on that brings three tasks into one place: replying to cold emails, managing leads and testing email delivery.",
 			href: "https://github.com/jim74763/instantly-addon",
 		},
 		{
-			title: "Template site",
-			text: "Built a tool that combines AI and reusable templates to generate website demos for outreach.",
+			title: "AI website demo generator",
+			text: "Built an AI tool that generates outreach demos from reusable templates instead of starting from scratch.",
 			href: "https://github.com/jim74763/template-site",
 		},
 		{
