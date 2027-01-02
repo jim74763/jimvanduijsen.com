@@ -20,4 +20,5 @@ export const navLinks: HeaderNavLink[] = [
 		label: "Software",
 		href: "/software",
 	},
+	{ label: "Book a call", href: "/call" },
 ];

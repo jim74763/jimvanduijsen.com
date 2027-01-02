@@ -76,4 +76,5 @@ export const links: HomeLinkItem[] = [
 		href: "/contact",
 		isExternal: false,
 	},
+	{ label: "Book a call", href: "/call", isExternal: false },
 ];

@@ -18,6 +18,12 @@ const Contact = () => {
 						Interested in working together? Fill out the form and I'll get back
 						to you.
 					</p>
+					<a
+						href="/call"
+						className="mt-5 inline-flex rounded-full border border-border px-5 py-2 text-sm font-semibold tracking-tight transition hover:bg-foreground hover:text-background"
+					>
+						Book a call
+					</a>
 				</header>
 				<div className="h-[650px] w-full overflow-hidden lg:flex-1">
 					<iframe

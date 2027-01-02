@@ -5,15 +5,15 @@ const tabs = [
 
 export const ViewControls = () => (
 	<div className="mb-8 flex items-center justify-between gap-3 sm:justify-end print:hidden">
-		<button
-			type="button"
+		<a
+			href="/Jim-van-Duijsen-CV.pdf"
+			download
 			data-cv-only
 			x-show="$store.view.is('cv')"
-			x-on:click="window.print()"
 			className="rounded-full border border-border px-5 py-2 text-sm font-semibold tracking-tight transition hover:bg-foreground hover:text-background"
 		>
 			Download PDF
-		</button>
+		</a>
 		<nav
 			aria-label="Page view"
 			className="ml-auto inline-flex rounded-full border border-border p-1 text-sm font-semibold tracking-tight"

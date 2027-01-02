@@ -62,42 +62,12 @@ export const CvView = () => (
 			<section>
 				<SectionTitle>Profile</SectionTitle>
 				<p className="text-sm font-medium leading-relaxed text-muted-foreground">
-					{cv.summary} {cv.availability}.
+					{cv.summary}
 				</p>
 			</section>
 
 			<section>
-				<SectionTitle>Experience</SectionTitle>
-				<div className="space-y-4 print:space-y-3">
-					{cv.experience.map((role) => (
-						<Entry key={role.organisation} {...role} />
-					))}
-				</div>
-			</section>
-
-			<section>
-				<SectionTitle>Education</SectionTitle>
-				<div className="space-y-3">
-					{cv.education.map((item) => (
-						<Entry key={item.organisation} {...item} />
-					))}
-				</div>
-			</section>
-
-			<section>
-				<SectionTitle>Skills</SectionTitle>
-				<dl className="space-y-1 text-sm font-medium leading-relaxed">
-					{cv.skills.map((skill) => (
-						<div key={skill.label} className="flex gap-3">
-							<dt className="w-36 shrink-0 font-semibold">{skill.label}</dt>
-							<dd className="text-muted-foreground">{skill.value}</dd>
-						</div>
-					))}
-				</dl>
-			</section>
-
-			<section>
-				<SectionTitle>Projects</SectionTitle>
+				<SectionTitle>Selected projects</SectionTitle>
 				<ul className="space-y-2 text-sm font-medium leading-relaxed">
 					{cv.projects.map((project) => (
 						<li key={project.title} className="break-inside-avoid">
@@ -112,17 +82,39 @@ export const CvView = () => (
 						</li>
 					))}
 				</ul>
+				<p className="mt-3 text-sm font-medium leading-relaxed text-muted-foreground">
+					{cv.projectsNote}
+				</p>
 			</section>
 
 			<section>
-				<SectionTitle>Certificates and languages</SectionTitle>
-				<p className="text-sm font-medium leading-relaxed text-muted-foreground">
-					{cv.certificates}
-				</p>
-				<p className="mt-1 text-sm font-medium leading-relaxed text-muted-foreground">
-					<span className="font-semibold text-foreground">Languages:</span>{" "}
-					{cv.languages}
-				</p>
+				<SectionTitle>Experience</SectionTitle>
+				<div className="space-y-4 print:space-y-3">
+					{cv.experience.map((role) => (
+						<Entry key={role.organisation} {...role} />
+					))}
+				</div>
+			</section>
+
+			<section>
+				<SectionTitle>Skills &amp; languages</SectionTitle>
+				<dl className="space-y-1 text-sm font-medium leading-relaxed">
+					{cv.skills.map((skill) => (
+						<div key={skill.label} className="flex gap-3">
+							<dt className="w-36 shrink-0 font-semibold">{skill.label}</dt>
+							<dd className="text-muted-foreground">{skill.value}</dd>
+						</div>
+					))}
+				</dl>
+			</section>
+
+			<section>
+				<SectionTitle>Education</SectionTitle>
+				<div className="space-y-3">
+					{cv.education.map((item) => (
+						<Entry key={item.organisation} {...item} />
+					))}
+				</div>
 			</section>
 		</div>
 	</div>

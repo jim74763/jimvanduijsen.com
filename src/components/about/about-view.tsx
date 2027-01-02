@@ -3,6 +3,7 @@ import {
 	education,
 	experience,
 	projects,
+	projectsNote,
 	skills,
 	story,
 } from "../../content/about.js";
@@ -60,6 +61,9 @@ export const AboutView = () => (
 
 		<SectionTitle>Featured projects</SectionTitle>
 		<ItemList items={projects} />
+		<p className="mt-3 text-base font-medium leading-relaxed text-muted-foreground">
+			{projectsNote}
+		</p>
 
 		<SectionTitle>Skills</SectionTitle>
 		<ItemList items={skills} />

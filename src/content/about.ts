@@ -11,35 +11,37 @@ export type AboutItem = {
 
 export const story = {
 	paragraphs: [
-		"I'm a frontend developer working in Next.js, React and TypeScript, growing into full stack. I started building websites while still in high school, taught myself TypeScript and React, and turned that into client work, then a job. Today I work at Crypto Insiders and study International Business at THUAS. I'm available for part-time work.",
+		"Frontend developer working in Next.js, React and TypeScript, growing into full stack. I started building websites in high school, taught myself TypeScript and React, and turned that into client work, then a job. Currently working at Crypto Insiders and studying International Business at THUAS. Available for part-time work.",
 	],
 	languages: "Dutch (native), English (fluent)",
 };
 
 export const experience: AboutItem[] = [
 	{
-		title: "Crypto Insiders",
-		subtitle: "Frontend developer",
-		period: "2025 to present",
-		link: "https://crypto-insiders.nl",
-		linkLabel: "Visit Crypto Insiders",
-		body: "The largest crypto and blockchain news outlet in the Benelux. I worked on the migration from WordPress to Next.js, migrating 50+ pages and rebuilding many of the original pages pixel-perfect in React, TypeScript and Tailwind. I also implemented Google Publisher Tag to serve ads.",
+		title: "Agentic Fluxus",
+		period: "2026 to present",
+		subtitle: "AI for business",
+		body: "I work with the team at A’DAM Tower in Amsterdam. The team builds custom AI solutions for businesses and enterprises.",
 	},
 	{
-		title: "DC Lab website, THUAS",
-		link: "https://dc-lab.org",
-		linkLabel: "Visit DC Lab",
-		body: "A site for the DC Lab research group where they publish events and papers. Built with Next.js, React, Tailwind and Payload CMS, so the team can update content without a developer.",
+		title: "Crypto Insiders",
+		subtitle: "Frontend developer",
+		period: "2025–2026",
+		link: "https://crypto-insiders.nl",
+		linkLabel: "Visit Crypto Insiders",
+		body: "I worked on the move from WordPress to Next.js at one of the largest crypto news sites in the Benelux. My part was rebuilding pages in React and TypeScript and getting ads running on the new site.",
 	},
 	{
 		title: "Web agency (jimvd.xyz)",
+		period: "2025",
 		link: "https://jimvd.xyz",
 		linkLabel: "Visit Jimvd.xyz",
 		extraLink: {
 			href: "https://jimvd.xyz/testimonials",
 			label: "Portfolio and testimonials",
 		},
-		body: "Before Crypto Insiders I ran a small web agency building Next.js and React sites for clients. The portfolio and testimonials are still online.",
+		body: "Before joining Crypto Insiders, I ran a small web agency. I built websites for clients using Next.js and React. The portfolio and client testimonials are still online at jimvd.xyz.",
+		subtitle: "Founder",
 	},
 ];
 
@@ -49,68 +51,70 @@ export const education: AboutItem[] = [
 		subtitle: "International Business",
 		period: "2026 to 2030",
 	},
-	{
-		title: "Ashram College",
-		subtitle: "HAVO",
-		period: "2020 to 2026",
-	},
+	{ title: "Ashram College", subtitle: "HAVO", period: "2020 to 2026" },
 ];
 
+export const projectsNote =
+	"I’ve also built plenty of smaller tools and experiments that I haven’t published yet.";
+
 export const projects: AboutItem[] = [
+	{
+		title: "Crypto Insiders website",
+		link: "https://crypto-insiders.nl",
+		linkLabel: "Visit Crypto Insiders",
+		body: "I migrated 50+ pages from WordPress to Next.js, matching the original designs in React, TypeScript and Tailwind. I also integrated Google Publisher Tag to serve ads.",
+	},
+	{
+		title: "DC Lab website, THUAS",
+		link: "https://dc-lab.org",
+		linkLabel: "Visit DC Lab",
+		body: "The researchers at DC Lab wanted to publish papers and announce events themselves. I built their site with Next.js and Payload CMS so they can do both without a developer.",
+	},
 	{
 		title: "Instantly add-on",
 		link: "https://github.com/jim74763/instantly-addon",
 		linkLabel: "View the repo",
-		body: "Instantly.ai locked a feature I needed behind a plan that cost 50 euros more per month. I built my own add-on on top of their API, with AI help, and published the repo. It is a self-hosted companion to Instantly for handling cold-email replies, managing leads, and testing delivery from one dashboard.",
+		body: "A feature I needed would have cost me an extra €50 a month. Instead, I used the Instantly API to build a dashboard where I can reply to cold emails, manage leads and test email delivery.",
 	},
 	{
-		title: "Template site",
+		title: "AI website demo generator",
 		link: "https://github.com/jim74763/template-site",
 		linkLabel: "View the repo",
 		extraLink: { href: "https://template.jimvd.xyz", label: "Live demo" },
-		body: "AI-generated website demos that I use for my email marketing. They are generated with AI from a handful of prebuilt website templates, and you can also view the templates as they are on the live demo. Built with Next.js, React, TypeScript, Tailwind, shadcn/ui and OpenRouter.",
+		body: "I wanted to show potential clients what their website could look like. I built a set of reusable templates and a tool that uses AI to turn them into personalised demos.",
 	},
 	{
 		title: "This website",
 		link: "https://github.com/jim74763/jimvanduijsen.com",
 		linkLabel: "View the repo",
-		body: "The source code of this website is public on my GitHub. It runs on Cloudflare Workers and is built with Hono, Tailwind and Alpine.js.",
+		body: "I built this site with Hono, Tailwind and Alpine.js. It runs on Cloudflare Workers, and the source code is on GitHub.",
 	},
 	{
 		title: "Self-hosted mail server",
-		body: "I run my own mail server for email marketing. In Mailreach inbox placement tests with real Microsoft and Google inboxes, Outlook reached up to 100% inbox placement, and Google deliverability is also strong when I send through an SMTP relay. I run it in two setups: inboxes on the server's own IP and inboxes behind SMTP relays.",
-		bullets: [
-			"Runs on a Hetzner VPS, hosted with Docker, with Grafana for logs.",
-			"I deliberately did not use Kubernetes or Docker Swarm, because this is too small a project to justify the extra complexity. Plain Docker is simpler to run and maintain.",
-		],
+		body: "I run a mail server on a Hetzner VPS with Docker and Grafana. I test how often emails reach the inbox when I send them directly versus through an SMTP relay.",
 	},
 	{
 		title: "Self-hosting and automation",
-		body: "I host my own services to avoid subscription and hosting fees.",
-		bullets: [
-			"Two VPS servers: one with Docker and Caddy as reverse proxy for automatic SSL and authentication, and one with Coolify, a self-hosted Vercel alternative that deploys straight from GitHub.",
-			"n8n for deterministic workflows, mainly data cleaning and enrichment, self-hosted in Docker. Claude now handles most tasks that need judgment.",
-			"A home agent server: an old laptop running Omarchy, DHH's agent-friendly Linux distribution, for long-running AI coding agents.",
-		],
+		body: "I use Docker and Coolify to host my own tools, including n8n for cleaning and enriching data. At home, an old laptop running Linux handles longer coding tasks for my AI agents.",
 	},
 	{
 		title: "IoT and home automation",
-		body: "I've been building with IoT and home automation since I was 12. I run Home Assistant on a Pi with Zigbee networks, mainly using Philips Hue lighting. Hue bulbs are expensive, so I pair cheaper IKEA Zigbee bulbs with the Hue setup instead. I also program custom Arduino and ESP devices with ESPHome, Tasmota or the Arduino IDE, now paired with Claude Code, and I have some experience with embedded systems.",
+		body: "I’ve been tinkering with home automation since I was 12. I run Home Assistant on a Raspberry Pi and pair IKEA Zigbee bulbs with Philips Hue because the IKEA bulbs cost less.",
 	},
 ];
 
 export const skills: AboutItem[] = [
 	{
-		title: "Next.js, React, TypeScript",
-		body: "My main stack, used at work and in every side project.",
-	},
-	{
 		title: "AI coding agents",
-		body: "I learned to program first and added AI afterwards, so I can review and steer what it writes. I mainly use Claude Code, Codex and Pi (an open-source, minimalist coding agent with only read, write and bash tools).",
+		body: "I learned to code before I started using AI, so I can review what an agent writes and change it when needed. I use Claude Code, Codex, Grokbot and Pi.",
 	},
 	{
-		title: "Learning fast",
-		body: "When I had to implement Google Publisher Tag, Google's ad library, I got it running on the site quickly by combining the docs with AI. The same happened with Alpine.js for this website. I didn't know it well and don't use it often, but with a coding agent to help I learned it quickly and adapted fast. New tools rarely slow me down.",
+		title: "Next.js, React and TypeScript",
+		body: "These are the tools I use most for client websites, dashboards and my own projects.",
+	},
+	{
+		title: "Learning new tools",
+		body: "When I needed to get Google Publisher Tag working, I used a coding agent alongside Google’s documentation. I learned Alpine.js the same way while building this site.",
 	},
 	{
 		title: "AI certificates",
@@ -118,6 +122,6 @@ export const skills: AboutItem[] = [
 			href: "https://www.linkedin.com/in/jim-van-duijsen/",
 			label: "LinkedIn profile",
 		},
-		body: "I hold several Nebius AI certificates on using and implementing AI well. You can see the certificates on my LinkedIn profile.",
+		body: "You can find my Nebius AI certificates on LinkedIn.",
 	},
 ];

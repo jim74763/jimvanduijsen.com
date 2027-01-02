@@ -7,11 +7,11 @@ export type CvRole = {
 
 export const cv = {
 	name: "Jim van Duijsen",
-	headline: "Frontend developer",
+	headline: "AI Operator | Automation & Web Development",
 	location: "The Netherlands",
 	availability: "Available for part-time work",
 	summary:
-		"Frontend developer working in Next.js, React and TypeScript, growing into full stack. I started building websites in high school, taught myself TypeScript and React, and turned that into client work, then a job. Currently working at Crypto Insiders and studying International Business at THUAS.",
+		"I'm a frontend developer and International Business student at THUAS looking for part-time AI operator work. I build websites with Next.js, React and TypeScript and automate workflows with n8n. At Crypto Insiders, I migrated 50+ pages from WordPress to Next.js.",
 	links: [
 		{ label: "jimvanduijsen.com", href: "https://www.jimvanduijsen.com" },
 		{
@@ -19,7 +19,7 @@ export const cv = {
 			href: "https://www.linkedin.com/in/jim-van-duijsen/",
 		},
 		{ label: "GitHub", href: "https://github.com/jim74763" },
-		{ label: "Email", href: "mailto:hello@jimvanduijsen.nl" },
+		{ label: "hello@jimvanduijsen.nl", href: "mailto:hello@jimvanduijsen.nl" },
 		{
 			label: "Contact",
 			href: "https://www.jimvanduijsen.com/contact",
@@ -27,28 +27,27 @@ export const cv = {
 	],
 	experience: [
 		{
-			title: "Frontend developer",
-			organisation: "Crypto Insiders",
-			period: "2025 to present",
+			title: "AI for business",
+			organisation: "Agentic Fluxus",
+			period: "2026 to present",
 			points: [
-				"Largest crypto and blockchain news outlet in the Benelux.",
-				"Migrated 50+ pages from WordPress to Next.js, rebuilding many of them pixel-perfect in React, TypeScript and Tailwind.",
-				"Implemented Google Publisher Tag to serve ads.",
+				"I work with the Agentic Fluxus team at A’DAM Tower in Amsterdam. The team creates custom AI solutions for businesses and enterprises.",
 			],
 		},
 		{
 			title: "Frontend developer",
-			organisation: "DC Lab website, THUAS",
+			organisation: "Crypto Insiders",
+			period: "2025–2026",
 			points: [
-				"Built the site for the DC Lab research group, where they publish events and papers.",
-				"Next.js, React, Tailwind and Payload CMS, so the team can update content without a developer.",
+				"Migrated 50+ pages from WordPress to Next.js using React, TypeScript and Tailwind. Implemented Google Publisher Tag to serve ads.",
 			],
 		},
 		{
 			title: "Founder",
 			organisation: "Web agency (jimvd.xyz)",
+			period: "2025",
 			points: [
-				"Built Next.js and React sites for clients. Portfolio and testimonials are online at jimvd.xyz.",
+				"Built Next.js and React websites for clients through my own web agency.",
 			],
 		},
 	] satisfies CvRole[],
@@ -70,40 +69,40 @@ export const cv = {
 			value: "Next.js, React, TypeScript, Tailwind, Payload CMS",
 		},
 		{
-			label: "AI coding agents",
-			value: "Claude Code, Codex, Pi",
+			label: "AI & automation",
+			value: "Claude Code, Codex, Pi, n8n, Grokbot",
 		},
 		{
 			label: "Infrastructure",
-			value: "Docker, Caddy, Coolify, Hetzner VPS, Grafana, n8n",
+			value: "Docker, Caddy, Coolify, Hetzner VPS, Grafana",
 		},
 		{
-			label: "IoT and embedded",
-			value: "Home Assistant, Zigbee, ESPHome, Tasmota, Arduino",
+			label: "Languages",
+			value: "Dutch (native), English (fluent)",
 		},
 	],
 	projects: [
 		{
+			title: "Crypto Insiders website",
+			text: "Migrated 50+ pages from WordPress to Next.js and integrated Google Publisher Tag to serve ads.",
+			href: "https://crypto-insiders.nl",
+		},
+		{
+			title: "DC Lab website, THUAS",
+			text: "Built a Next.js site with Payload CMS so DC Lab researchers can publish events and papers without a developer.",
+			href: "https://dc-lab.org",
+		},
+		{
 			title: "Instantly add-on",
-			text: "Self-hosted companion to Instantly.ai for handling cold-email replies, managing leads and testing delivery.",
+			text: "Built a self-hosted Instantly add-on that brings three tasks into one place: replying to cold emails, managing leads and testing email delivery.",
 			href: "https://github.com/jim74763/instantly-addon",
 		},
 		{
-			title: "Template site",
-			text: "AI-generated website demos built from prebuilt templates, used for email marketing.",
+			title: "AI website demo generator",
+			text: "Built an AI tool that generates outreach demos from reusable templates instead of starting from scratch.",
 			href: "https://github.com/jim74763/template-site",
 		},
-		{
-			title: "This website",
-			text: "Public source code. Runs on Cloudflare Workers, built with Hono, Tailwind and Alpine.js.",
-			href: "https://github.com/jim74763/jimvanduijsen.com",
-		},
-		{
-			title: "Self-hosted mail server",
-			text: "Own mail server for email marketing on a Hetzner VPS with Docker and Grafana. Up to 100% Outlook inbox placement in Mailreach tests.",
-		},
 	],
-	certificates:
-		"Several Nebius AI certificates on using and implementing AI well (see LinkedIn).",
-	languages: "Dutch (native), English (fluent)",
+	projectsNote:
+		"I’ve built a lot more cool projects that I haven’t published yet.",
 };

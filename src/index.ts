@@ -1,5 +1,6 @@
 import { Hono } from "hono";
 import { aboutPage } from "./pages/about.js";
+import { callPage } from "./pages/call.js";
 import { contactPage } from "./pages/contact.js";
 import { homePage } from "./pages/home.js";
 import { softwarePage } from "./pages/software.js";
@@ -15,6 +16,9 @@ app.get("/sitemap.xml", (c) =>
 app.get("/", (c) => c.html(homePage()));
 
 app.get("/contact", (c) => c.html(contactPage()));
+
+app.get("/call", (c) => c.html(callPage()));
+app.get("/cal", (c) => c.redirect("/call", 301));
 
 app.get("/about", (c) => c.html(aboutPage()));
 
