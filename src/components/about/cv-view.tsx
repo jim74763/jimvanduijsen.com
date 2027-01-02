@@ -1,4 +1,3 @@
-import { projectsNote } from "../../content/about.js";
 import { cv } from "../../content/cv.js";
 
 const SectionTitle = ({ children }: { children: string }) => (
@@ -68,7 +67,7 @@ export const CvView = () => (
 			</section>
 
 			<section>
-				<SectionTitle>Projects</SectionTitle>
+				<SectionTitle>Selected projects</SectionTitle>
 				<ul className="space-y-2 text-sm font-medium leading-relaxed">
 					{cv.projects.map((project) => (
 						<li key={project.title} className="break-inside-avoid">
@@ -84,7 +83,7 @@ export const CvView = () => (
 					))}
 				</ul>
 				<p className="mt-3 text-sm font-medium leading-relaxed text-muted-foreground">
-					{projectsNote}
+					{cv.projectsNote}
 				</p>
 			</section>
 
@@ -98,16 +97,7 @@ export const CvView = () => (
 			</section>
 
 			<section>
-				<SectionTitle>Education</SectionTitle>
-				<div className="space-y-3">
-					{cv.education.map((item) => (
-						<Entry key={item.organisation} {...item} />
-					))}
-				</div>
-			</section>
-
-			<section>
-				<SectionTitle>Skills</SectionTitle>
+				<SectionTitle>Skills &amp; languages</SectionTitle>
 				<dl className="space-y-1 text-sm font-medium leading-relaxed">
 					{cv.skills.map((skill) => (
 						<div key={skill.label} className="flex gap-3">
@@ -119,14 +109,12 @@ export const CvView = () => (
 			</section>
 
 			<section>
-				<SectionTitle>Certificates and languages</SectionTitle>
-				<p className="text-sm font-medium leading-relaxed text-muted-foreground">
-					{cv.certificates}
-				</p>
-				<p className="mt-1 text-sm font-medium leading-relaxed text-muted-foreground">
-					<span className="font-semibold text-foreground">Languages:</span>{" "}
-					{cv.languages}
-				</p>
+				<SectionTitle>Education</SectionTitle>
+				<div className="space-y-3">
+					{cv.education.map((item) => (
+						<Entry key={item.organisation} {...item} />
+					))}
+				</div>
 			</section>
 		</div>
 	</div>

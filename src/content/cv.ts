@@ -19,7 +19,7 @@ export const cv = {
 			href: "https://www.linkedin.com/in/jim-van-duijsen/",
 		},
 		{ label: "GitHub", href: "https://github.com/jim74763" },
-		{ label: "Email", href: "mailto:hello@jimvanduijsen.nl" },
+		{ label: "hello@jimvanduijsen.nl", href: "mailto:hello@jimvanduijsen.nl" },
 		{
 			label: "Contact",
 			href: "https://www.jimvanduijsen.com/contact",
@@ -39,9 +39,7 @@ export const cv = {
 			organisation: "Crypto Insiders",
 			period: "2025–2026",
 			points: [
-				"Largest crypto and blockchain news outlet in the Benelux.",
-				"Migrated 50+ pages from WordPress to Next.js, rebuilding many of them pixel-perfect in React, TypeScript and Tailwind.",
-				"Implemented Google Publisher Tag to serve ads.",
+				"Migrated 50+ pages from WordPress to Next.js using React, TypeScript and Tailwind. Implemented Google Publisher Tag to serve ads.",
 			],
 		},
 		{
@@ -49,7 +47,7 @@ export const cv = {
 			organisation: "Web agency (jimvd.xyz)",
 			period: "2025",
 			points: [
-				"Built Next.js and React sites for clients. Portfolio and testimonials are online at jimvd.xyz.",
+				"Built Next.js and React websites for clients through my own web agency.",
 			],
 		},
 	] satisfies CvRole[],
@@ -79,8 +77,8 @@ export const cv = {
 			value: "Docker, Caddy, Coolify, Hetzner VPS, Grafana",
 		},
 		{
-			label: "IoT and embedded",
-			value: "Home Assistant, Zigbee, ESPHome, Tasmota, Arduino",
+			label: "Languages",
+			value: "Dutch (native), English (fluent)",
 		},
 	],
 	projects: [
@@ -104,17 +102,7 @@ export const cv = {
 			text: "Built an AI tool that generates outreach demos from reusable templates instead of starting from scratch.",
 			href: "https://github.com/jim74763/template-site",
 		},
-		{
-			title: "This website",
-			text: "Public source code. Runs on Cloudflare Workers, built with Hono, Tailwind and Alpine.js.",
-			href: "https://github.com/jim74763/jimvanduijsen.com",
-		},
-		{
-			title: "Self-hosted mail server",
-			text: "Own mail server for email marketing on a Hetzner VPS with Docker and Grafana. Up to 100% Outlook inbox placement in Mailreach tests.",
-		},
 	],
-	certificates:
-		"Several Nebius AI certificates on using and implementing AI well (see LinkedIn).",
-	languages: "Dutch (native), English (fluent)",
+	projectsNote:
+		"I’ve built a lot more cool projects that I haven’t published yet.",
 };
