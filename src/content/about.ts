@@ -62,6 +62,12 @@ export const projectsNote =
 
 export const projects: AboutItem[] = [
 	{
+		title: "Crypto Insiders website",
+		link: "https://crypto-insiders.nl",
+		linkLabel: "Visit Crypto Insiders",
+		body: "I migrated 50+ pages from WordPress to Next.js, rebuilt page layouts in React, TypeScript and Tailwind, and integrated Google Publisher Tag to serve ads.",
+	},
+	{
 		title: "DC Lab website, THUAS",
 		link: "https://dc-lab.org",
 		linkLabel: "Visit DC Lab",

@@ -85,6 +85,11 @@ export const cv = {
 	],
 	projects: [
 		{
+			title: "Crypto Insiders website",
+			text: "Migrated 50+ pages from WordPress to Next.js and integrated Google Publisher Tag to serve ads.",
+			href: "https://crypto-insiders.nl",
+		},
+		{
 			title: "DC Lab website, THUAS",
 			text: "Built a Next.js site with Payload CMS so DC Lab researchers can publish events and papers without a developer.",
 			href: "https://dc-lab.org",
