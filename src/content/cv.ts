@@ -72,7 +72,7 @@ export const cv = {
 		},
 		{
 			label: "AI & automation",
-			value: "Claude Code, Codex, Pi, n8n",
+			value: "Claude Code, Codex, Pi, n8n, Grokbot",
 		},
 		{
 			label: "Infrastructure",

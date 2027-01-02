@@ -116,7 +116,7 @@ export const skills: AboutItem[] = [
 	},
 	{
 		title: "AI coding agents",
-		body: "I learned to program first and added AI afterwards, so I can review and steer what it writes. I mainly use Claude Code, Codex and Pi (an open-source, minimalist coding agent with only read, write and bash tools).",
+		body: "I learned to program first and added AI afterwards, so I can review and steer what it writes. I mainly use Claude Code, Codex, Grokbot and Pi (an open-source, minimalist coding agent with only read, write and bash tools).",
 	},
 	{
 		title: "Learning fast",
